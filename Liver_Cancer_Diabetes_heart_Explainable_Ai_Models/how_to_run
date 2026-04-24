@@ -1,0 +1,30 @@
+To Run app -->
+in (.venu) cmd -->        uvicorn liver_app:app --reload
+
+
+
+To Run app2 -->
+in (.venu) cmd -->         uvicorn liver_app2:app --reload
+
+
+
+
+To Run app2 -->
+in (.venu) cmd -->         uvicorn diabetes_app:app --reload
+
+
+
+To Run app2 -->
+in (.venu) cmd -->          uvicorn cancer_app:app --reload
+
+
+
+To Run app2 -->
+in (.venu) cmd -->          uvicorn heart_app:app --reload
+
+
+
+To Run app2 -->
+in (.venu) cmd -->          uvicorn heart_app2:app --reload
+# Run with uvicorn directly
+uvicorn heart_app2:app --reload --host 0.0.0.0 --port 8000
